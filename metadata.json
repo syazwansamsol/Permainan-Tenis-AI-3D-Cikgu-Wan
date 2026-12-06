@@ -1,0 +1,10 @@
+{
+  "name": "Permainan Tenis Cikgu Wan ",
+  "description": "Permainan tenis arked 3D dengan kinematik raket pantas, watak Mii ekspresif, kawalan gerakan kamera web & telefon, serta muzik dinamik. Dicipta oleh Cikgu Syazwan Samsol.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
